@@ -8,7 +8,7 @@ from app.schemas import AsistenciaResponse
 
 ZONA_HORARIA = ZoneInfo("America/Mexico_City")
 HORA_INICIO = time(17, 20)
-HORA_FIN = time(19, 30)
+HORA_FIN = time(20, 30)
 
 
 def obtener_o_crear_evento(db: Session):
